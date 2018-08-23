@@ -1,5 +1,3 @@
-## Components
-
 `treeco` has three available functions and two datasets: `eco_run.R`, `eco_run_all.R`, `eco_demo.R`, `eco_data` and `species_data`.
 
 ### eco_run.R
