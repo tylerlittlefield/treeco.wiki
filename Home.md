@@ -1,3 +1,5 @@
+# Regions
+
 Choosing a region in `treeco` isn't very obvious. You have to give the `region` argument the regions code. See the `currency_data` for the region codes and their corresponding region name.
 
 |  region_code |               region_name |
